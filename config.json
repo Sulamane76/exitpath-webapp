@@ -1,0 +1,84 @@
+[
+    {
+        "expander": "📈 Go-To-Market & Funnel",
+        "sections": [
+            {
+                "subheader": "Team Ratios & Productivity",
+                "inputs": [
+                    {"key": "SDRs per AE", "type": "slider", "args": [1, 5, 2, 1], "help": "The number of SDRs supporting each AE."},
+                    {"key": "CS Reps per AE", "type": "slider", "args": [0.5, 3.0, 1.0, 0.5], "help": "The number of Customer Success reps per AE."},
+                    {"key": "Leads Generated per SDR per Month", "type": "slider", "args": [0, 100, 40, 5], "help": "Number of qualified leads a fully-ramped SDR generates each month."}
+                ]
+            },
+            {
+                "subheader": "Funnel Conversion (%)",
+                "inputs": [
+                    {"key": "Lead to MarketFit Pct", "type": "slider", "args": [0, 100, 50, 5]},
+                    {"key": "MarketFit to CompanyFit Pct", "type": "slider", "args": [0, 100, 30, 5]},
+                    {"key": "CompanyFit to Ready Pct", "type": "slider", "args": [0, 100, 20, 5]},
+                    {"key": "Ready to Go Pct", "type": "slider", "args": [0, 100, 10, 5]}
+                ]
+            }
+        ]
+    },
+    {
+        "expander": "🤖 Product, Pricing & AI",
+        "sections": [
+            {
+                "subheader": "Product Pricing ($)",
+                "inputs": [
+                    {"key": "Price Market Fit", "type": "number", "args": [500]},
+                    {"key": "Price Company Fit", "type": "number", "args": [15000]},
+                    {"key": "Price Ready", "type": "number", "args": [50000]},
+                    {"key": "Fee Pct Go", "type": "number", "args": [1.5]},
+                    {"key": "Average Deal Size Go", "type": "number", "args": [75000000]}
+                ]
+            },
+            {
+                "subheader": "AI & Delivery",
+                "inputs": [
+                    {"key": "Analyst Hours per Report Start", "type": "slider", "args": [5, 40, 20, 1]},
+                    {"key": "Analyst Hours Efficiency Gain per Quarter Pct", "type": "slider", "args": [0, 25, 10, 1]},
+                    {"key": "Additional Hours for Ready and Go Products", "type": "slider", "args": [0, 20, 10, 1]},
+                    {"key": "Analyst Hourly Cost", "type": "number", "args": [75]}
+                ]
+            }
+        ]
+    },
+    {
+        "expander": "💸 Financials & Team",
+        "sections": [
+            {
+                "subheader": "Investor Platform (SaaS)",
+                "inputs": [
+                    {"key": "New Investor Licenses per Q", "type": "slider", "args": [0, 20, 5, 1]},
+                    {"key": "Investor License Price per Month", "type": "number", "args": [2500]},
+                    {"key": "Platform Churn Rate (%)", "type": "slider", "args": [0.0, 10.0, 3.0, 0.1]},
+                    {"key": "Annual Expansion Rate (%)", "type": "slider", "args": [0, 50, 15, 1]}
+                ]
+            },
+            {
+                "subheader": "Salaries & Costs ($)",
+                "inputs": [
+                    {"key": "AE OTE ($)", "type": "number", "args": [150000]},
+                    {"key": "Salary CS", "type": "number", "args": [10000]},
+                    {"key": "Benefits and Payroll Tax as Pct of Salary", "type": "slider", "args": [15, 40, 25, 1]},
+                    {"key": "Sales Commission as Pct of Revenue", "type": "slider", "args": [5, 20, 10, 1]},
+                    {"key": "G and A as Pct of Revenue", "type": "slider", "args": [5, 25, 15, 1]},
+                    {"key": "Capex per New Hire", "type": "number", "args": [3000]}
+                ]
+            },
+            {
+                "subheader": "Financial Assumptions",
+                "inputs": [
+                    {"key": "AE Quota Multiplier (x OTE)", "type": "slider", "args": [3, 10, 6, 1]},
+                    {"key": "Accounts Receivable Days", "type": "number", "args": [30]},
+                    {"key": "Accounts Payable Days", "type": "number", "args": [30]},
+                    {"key": "Monthly Churn Rate (%)", "type": "slider", "args": [0.0, 10.0, 3.0, 0.1]},
+                    {"key": "Funding Amount", "type": "number", "args": [3000000]},
+                    {"key": "Funding Month (1-60)", "type": "slider", "args": [1, 60, 1, 1]}
+                ]
+            }
+        ]
+    }
+]
